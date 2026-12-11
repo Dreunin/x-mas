@@ -1,0 +1,69 @@
+# Christmas name pool: characters from Danish TV Christmas shows (called "julekalendere"), plus a few festive extras
+globalWeight: 3300
+lookWeights:
+  - 49
+  - 49
+  - 2
+  - 0
+maleFirst:
+  # The Julekalender 
+  - Hansi
+  - Günther
+  - Fritz
+  # Pyrus
+  - Pyrus
+  - Julle
+  # Jesus & Josefine 
+  - Jesus
+  - Oskar
+  - Lukas
+  - Josef
+  # Jul på Vesterbro 
+  - Stewart
+  - Danny
+  - Arne
+  # Jul i Valhal
+  - Jonas 
+  # Festive extras
+  - Rudolf
+  - Nissen
+  - Klejne
+femaleFirst:
+  # Pyrus
+  - Kandis
+  - Josefine
+  - Freja
+  - Mille
+  - Molly
+  # Jesus & Josefine 
+  - Maria
+  # Jul på Vesterbro
+  - Randi
+  - Greta
+  # Jul i Valhal
+  - Sofie
+  - Tove
+  - Ydun
+  - Ragnhild
+  - Emma
+  # Festive extras
+  - Lucia
+  - Gløgg
+maleLast:
+  - Bertramsen
+  - Guttenborg
+  - Gyldengrød
+  - Brahe
+  - Krusø
+  - Thorsen
+  - Stardust
+  - Nougatgren
+  - Johansen
+  - Stormand
+  - Risalamande
+  - Pebernød
+  - Æbleskive
+  - Julemand
+  - Kravlenisse
+  - Nissemand
+  - Risengrød
