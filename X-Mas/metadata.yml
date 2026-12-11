@@ -1,9 +1,9 @@
 #
 # metadata.yaml for X-Mas
 
-name: "X-Mas: Christmas Revenge"
-version: "0.3"
-description: "Santa stopped being nice and sends his minions forth! Can you stop the invading forces of Christmas?"
-author: kav2k
+name: "X-Com: Save X-Max"
+version: "0.5"
+description: "The aliens love Christmas, but Santa didn't want to bring them gifts, so they invade to take ours! This is a continuation of the 'x-mas' mod by kav2k."
+author: dreunin
 
 master: xcom1
