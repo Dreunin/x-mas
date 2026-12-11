@@ -1,16 +1,38 @@
 extraSprites:
   - type: BIGOBS.PCK
     files:
+      39: Sprites/BigObs/BIGOBS_39.PNG
       46: Sprites/BigObs/BIGOBS_46.PNG
+      47: Sprites/BigObs/BIGOBS_47.PNG
+      48: Sprites/BigObs/BIGOBS_48.PNG
       49: Sprites/BigObs/BIGOBS_49.PNG
+      50: Sprites/BigObs/BIGOBS_50.PNG
+      51: Sprites/BigObs/BIGOBS_51.PNG
+      52: Sprites/BigObs/BIGOBS_52.PNG
+      53: Sprites/BigObs/BIGOBS_53.PNG
   - type: FLOOROB.PCK
     files:
+      38: Sprites/FloorOb/FLOOROB_38.PNG
       42: Sprites/FloorOb/FLOOROB_42.PNG
+      43: Sprites/FloorOb/FLOOROB_43.PNG
+      44: Sprites/FloorOb/FLOOROB_44.PNG
       45: Sprites/FloorOb/FLOOROB_45.PNG
+      46: Sprites/FloorOb/FLOOROB_46.PNG
+      47: Sprites/FloorOb/FLOOROB_47.PNG
+      48: Sprites/FloorOb/FLOOROB_48.PNG
+      49: Sprites/FloorOb/FLOOROB_49.PNG
+      52: Sprites/FloorOb/FLOOROB_52.PNG
+      53: Sprites/FloorOb/FLOOROB_53.PNG
+      54: Sprites/FloorOb/FLOOROB_54.PNG
+      55: Sprites/FloorOb/FLOOROB_55.PNG
       56: Sprites/FloorOb/FLOOROB_56.PNG
       57: Sprites/FloorOb/FLOOROB_57.PNG
       58: Sprites/FloorOb/FLOOROB_58.PNG
       59: Sprites/FloorOb/FLOOROB_59.PNG
+      60: Sprites/FloorOb/FLOOROB_60.PNG
+      61: Sprites/FloorOb/FLOOROB_61.PNG
+      62: Sprites/FloorOb/FLOOROB_62.PNG
+      63: Sprites/FloorOb/FLOOROB_63.PNG
   - type: SECTOID.PCK
     files:
       32: Sprites/Sectoid/SECTOID_032.PNG
@@ -62,12 +84,315 @@ extraSprites:
     singleImage: true
     files:
       0: Sprites/Ufopaedia/UP042.png
+  # Muton
+  - type: MUTON.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 200
+    files:
+      0: Sprites/Muton/MUTON_000_standing.png
+  - type: MUTON.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 960
+    files:
+      40: Sprites/Muton/MUTON_040_walking.png
+  - type: MUTON.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 160
+    files:
+      232: Sprites/Muton/MUTON_232_weapon_arms.png
+  - type: MUTON.PCK
+    subX: 32
+    subY: 40
+    width: 96
+    height: 40
+    files:
+      264: Sprites/Muton/MUTON_264_death.png
+  # Floater
+  - type: FLOATER.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 120
+    files:
+      0: Sprites/Floater/FLOATER_000_standing.png
+  - type: FLOATER.PCK
+    subX: 32
+    subY: 40
+    width: 160
+    height: 320
+    files:
+      24: Sprites/Floater/FLOATER_024_floating.png
+  - type: FLOATER.PCK
+    subX: 32
+    subY: 40
+    width: 96
+    height: 40
+    files:
+      64: Sprites/Floater/FLOATER_064_death.png
+  - type: FLOATER.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 160
+    files:
+      67: Sprites/Floater/FLOATER_067_weapon_arms.png
+  # Snakeman
+  - type: SNAKEMAN.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 160
+    files:
+      0: Sprites/Snakeman/SNAKEMAN_000_standing.png
+  - type: SNAKEMAN.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 320
+    files:
+      32: Sprites/Snakeman/SNAKEMAN_032_tail_moving.png
+  - type: SNAKEMAN.PCK
+    subX: 32
+    subY: 40
+    width: 96
+    height: 40
+    files:
+      96: Sprites/Snakeman/SNAKEMAN_096_death.png
+  - type: SNAKEMAN.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 160
+    files:
+      99: Sprites/Snakeman/SNAKEMAN_099_weapon_arms.png
+  # Chryssalid
+  - type: CHRYS.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 160
+    files:
+      0: Sprites/Chryssalid/CHRYS_000_standing.png
+  - type: CHRYS.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 960
+    files:
+      32: Sprites/Chryssalid/CHRYS_032_walking.png
+  - type: CHRYS.PCK
+    subX: 32
+    subY: 40
+    width: 96
+    height: 40
+    files:
+      224: Sprites/Chryssalid/CHRYS_224_death.png
+  # Zombie
+  - type: ZOMBIE.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 40
+    files:
+      0: Sprites/Zombie/ZOMBIE_000_standing.png
+  - type: ZOMBIE.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 320
+    files:
+      8: Sprites/Zombie/ZOMBIE_008_walking.png
+  - type: ZOMBIE.PCK
+    subX: 32
+    subY: 40
+    width: 96
+    height: 40
+    files:
+      72: Sprites/Zombie/ZOMBIE_072_death.png
+  # Silacoid
+  - type: SILACOID.PCK
+    subX: 32
+    subY: 40
+    width: 192
+    height: 40
+    files:
+      0: Sprites/Silacoid/SILACOID_000_body.png
+  - type: SILACOID.PCK
+    subX: 32
+    subY: 40
+    width: 96
+    height: 40
+    files:
+      6: Sprites/Silacoid/SILACOID_006_death.png
+  # Celatid 
+  - type: CELATID.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 40
+    files:
+      0: Sprites/Celatid/CELATID_000_floating.png
+  - type: CELATID.PCK
+    subX: 32
+    subY: 40
+    width: 96
+    height: 40
+    files:
+      25: Sprites/Celatid/CELATID_025_death.png
+  # Sectopod 
+  - type: X_ROB.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 160
+    files:
+      0: Sprites/Sectopod/X_ROB_000_standing.png
+  - type: X_ROB.PCK
+    subX: 32
+    subY: 40
+    width: 512
+    height: 320
+    files:
+      32: Sprites/Sectopod/X_ROB_032_walking.png
+  # Reaper 
+  - type: X_REAP.PCK
+    subX: 32
+    subY: 40
+    width: 256
+    height: 160
+    files:
+      0: Sprites/Reaper/X_REAP_000_standing.png
+  - type: X_REAP.PCK
+    subX: 32
+    subY: 40
+    width: 512
+    height: 320
+    files:
+      32: Sprites/Reaper/X_REAP_032_walking.png
+  # Ufopaedia images
+  - type: UP012.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP012.png
+  - type: UP013.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP013.png
+  - type: UP014.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP014.png
+  - type: UP015.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP015.png
+  - type: UP018.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP018.png
+  - type: UP019.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP019.png
+  - type: UP020.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP020.png
+  - type: UP021.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP021.png
+  - type: UP022.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP022.png
+  - type: UP023.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP023.png
+  - type: UP026.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP026.png
+  - type: UP027.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP027.png
+  - type: UP028.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP028.png
+  - type: UP029.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP029.png
+  - type: UP030.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP030.png
+  - type: UP031.SPK
+    singleImage: true
+    files:
+      0: Sprites/Ufopaedia/UP031.png
+  # Red gloegg (glogg) shot:
+  - type: Projectiles
+    width: 105
+    height: 3
+    subX: 3
+    subY: 3
+    files:
+      385: Sprites/Projectiles/GLOEGG_SHOT.png
+  # Red gloegg splash: replaces the green plasma impact
+  - type: SMOKE.PCK
+    width: 320
+    height: 40
+    subX: 32
+    subY: 40
+    files:
+      46: Sprites/Projectiles/GLOEGG_SPLASH.png
+  # Alien "Present" (alien grenade)
+  - type: HANDOB.PCK
+    width: 256
+    height: 40
+    subX: 32
+    subY: 40
+    files:
+      128: Sprites/HandOb/HANDOB_128_present.png
+items:
+  # use red not green for other weapons
+  - type: CELATID_WEAPON
+    bulletSprite: 11
+  - type: STR_PLASMA_RIFLE
+    bulletSprite: 11
+  - type: STR_PLASMA_PISTOL
+    bulletSprite: 11
+  - type: STR_HEAVY_PLASMA
+    bulletSprite: 11
+  - type: STR_HOVERTANK_PLASMA
+    bulletSprite: 11
+  - type: CYBERDISC_WEAPON
+    bulletSprite: 11
+  - type: SECTOPOD_WEAPON
+    bulletSprite: 11
+  - type: STR_ALIEN_GRENADE
+    handSprite: 128
+# Adds the Christmas name pool on top of the normal nationalities. Remove the following 4 lines to disable those name
+soldiers:
+  - type: STR_SOLDIER
+    soldierNames:
+      - SoldierNamesXmas/Christmas.nam
 extraStrings:
   - type: en-US
     strings:
       STR_SECTOID_UFOPEDIA: "The Santoid hierarchy ranges from soldiers to leaders with powerful psionic abilities. These psionic powers can be used to demoralize soldiers in combat, or even take control of their minds. They tend to indulge in human abductions and cattle mutilation. The abduction is used for spreading seasonal cheer and developing clones for infiltrating human society. The cattle provide both nutrition and genetic material. This race appears to want to develop superior genetic hybrids to increase the efficiency of their hive-like society."
       STR_SECTOID_AUTOPSY: "Santoid autopsy"
-      STR_CYBERDISC_UFOPEDIA: "This miniature flying saucer is an automated terror weapon armed with a powerful plasma beam. The anti-gravity propulsion gives it a big advantage in difficult terrain. Its primary function is destruction and terror in the service of the Santoid race."
+      STR_SECTIOD_AUTOPSY_UFOPEDIA: "These small creatures are not what you would normally associate with Christmas. Luckily, they are not that strong, and their biggest danger is their ability to read your mind and possibly control it. The running theory is that they originally learned to telepathy to more easily determine who has been naugthy or nice."
       STR_SECTOID: "Santoid"
       STR_SECTOID_SOLDIER: "Santoid Soldier"
       STR_SECTOID_NAVIGATOR: "Santoid Navigator"
@@ -77,24 +402,147 @@ extraStrings:
       STR_SECTOID_COMMANDER: "Santoid Commander"
       STR_SECTOID_CORPSE: "Santoid Corpse"
 
-      STR_ETHEREAL_UFOPEDIA: "Santa is real and coming for you! This being has awesome mental powers which allow for telepathic communication and telekinetic abilities. The apparently weak physical abilities of this creature are sustained by its mental powers. We do not understand how these telekinetic powers work, since they seem to defy the laws of physics as we know them. They are extremely dangerous in any combat situation, where they rely on their mental powers for combat. They rarely appear on earth since they seem to rely on other races to pursue their objectives."
+      STR_ETHEREAL_UFOPEDIA: "Pretending to be Father Christmas has given this creature superior psionic powers. This being has awesome mental powers which allow for telepathic communication and telekinetic abilities. The apparently weak physical abilities of this creature are sustained by its mental powers. We do not understand how these telekinetic powers work, since they seem to defy the laws of physics as we know them. They are extremely dangerous in any combat situation, where they rely on their mental powers for combat. They rarely appear on earth since they seem to rely on other races to pursue their objectives."
       STR_ETHEREAL_AUTOPSY: "Santareal autopsy"
-      STR_ETHEREAL_AUTOPSY_UFOPEDIA: "This being is physically retarded and seems incapable of sustaining any life functions. The muscles are severely atrophied and the internal organs appear to be under-developed. The sensory organs, including the eyes, do not appear to function at all. The brain, however, is well developed and draws on a high proportion of the body's blood supply. It is a mystery as to how this creature can sustain itself without external support."
-      STR_MUTON_UFOPEDIA: "This humanoid creature is physically powerful and intelligent. They have a particular appetite for consuming raw flesh of any kind, which they need for sustenance like earth based carnivores. They appear to rely on telepathic commands from a race known as 'Santareals'. Once separated from this telepathic link their mental system appears to break down and they die. The cybernetic implants are used to enhance their combat performance. They are clearly the foot soldiers for a higher intelligence."
-      STR_SECTOPOD_UFOPEDIA: "Sectopods are robot creatures with a powerful laser beam weapon. The control of these mechanical beasts is via a telepathic link to their controllers, the Santareals. Sectopods are the most powerful terror weapon available to the alien forces."
+      STR_ETHEREAL_AUTOPSY_UFOPEDIA: "This being is physically weak and seems incapable of sustaining any life functions which is a far cry from the hearthy and jolly Santa Claus they try to imitate. The muscles are severely atrophied and the internal organs appear to be under-developed. The sensory organs, including the eyes, do not appear to function at all. The brain, however, is well developed and draws on a high proportion of the body's blood supply. It is a mystery as to how this creature can sustain itself without external support."
       STR_ETHEREAL: "Santareal"
       STR_ETHEREAL_SOLDIER: "Santareal Soldier"
       STR_ETHEREAL_LEADER: "Santareal Leader"
       STR_ETHEREAL_COMMANDER: "Santareal Commander"
       STR_ETHEREAL_CORPSE: "Santareal Corpse"
 
-      STR_IS_UNDER_ALIEN_CONTROL_MALE: "{0}{NEWLINE}is taken by the{NEWLINE}Christmas spirit!"
-      STR_IS_UNDER_ALIEN_CONTROL_FEMALE: "{0}{NEWLINE}is taken by the{NEWLINE}Christmas spirit!"
+      STR_IS_UNDER_ALIEN_CONTROL_MALE: "{0}{NEWLINE}is taken by the{NEWLINE}alien Christmas spirit!"
+      STR_IS_UNDER_ALIEN_CONTROL_FEMALE: "{0}{NEWLINE}is taken by the{NEWLINE}alien Christmas spirit!"
 
-      STR_CYBERDISC_UFOPEDIA: "This miniature flying saucer is an automated cheer weapon armed with a powerful plasma beam. The anti-gravity propulsion gives it a big advantage in difficult terrain. Its primary function is destruction and terror in the service of the Sectoid race. The \"gift tag\" has mild psionic properties, with individuals reporting seeing their own names while photographs of the object show an indistinct blur."
+      STR_CYBERDISC_UFOPEDIA: "This miniature flying saucer is an automated cheer weapon armed with a powerful plasma beam. The anti-gravity propulsion gives it a big advantage in difficult terrain. Its primary function is destruction and terror in the service of the Santoid race. The \"gift tag\" has mild psionic properties, with individuals reporting seeing their own names while photographs of the object show an indistinct blur."
       STR_CYBERDISC_AUTOPSY: "Cybergift autopsy"
-      STR_CYBERDISC_AUTOPSY_UFOPEDIA: "The Cybergift is well shielded and is particularly good at withstanding explosive ammunition. The primary anti-gravity system is too badly damaged to gain any understanding of its functioning. The \"gift tag\" simply displays a jumbled mess of lines, despite soldiers in the field claiming otherwise."
+      STR_CYBERDISC_AUTOPSY_UFOPEDIA: "It was not hard to guess what was hidding behind the gift wrapping. The Cybergift is well shielded and is particularly good at withstanding explosive ammunition. The primary anti-gravity system is too badly damaged to gain any understanding of its functioning. The \"gift tag\" simply displays a jumbled mess of lines, despite soldiers in the field claiming otherwise."
       STR_CYBERDISC: "Cybergift"
       STR_CYBERDISC_TERRORIST: "Cybergift Terrorist"
       STR_CYBERDISC_CORPSE: "Cybergift Corpse"
       CYBERDISC_WEAPON: "Cybergift Weapon"
+
+      STR_MUTON: "Elfton"
+      STR_MUTON_SOLDIER: "Elfton Soldier"
+      STR_MUTON_NAVIGATOR: "Elfton Navigator"
+      STR_MUTON_ENGINEER: "Elfton Engineer"
+      STR_MUTON_CORPSE: "Elfton Corpse"
+      STR_MUTON_AUTOPSY: "Elfton autopsy"
+      STR_MUTON_UFOPEDIA: "Elftons are incredibly buff elves. Years of lifting presents and sacks of toys have made them physically powerful and surprisingly intelligent. They usually devour all the protein during Christmas dinner. They rely on telepathic commands from the 'Santareals'."
+      STR_MUTON_AUTOPSY_UFOPEDIA: "The muscles of this elf are enormous, built on a strict diet of rice pudding with protein powder. The green 'skin' is an organically grown armor grafted onto the body, and numerous implants boost the heart and senses. Armor piercing ammunition is not very effective against their toughened skin. The hat provides little defence, and somehow the bell is silent."
+
+      STR_FLOATER: "Wreath Flyer"
+      STR_FLOATER_SOLDIER: "Wreath Flyer Soldier"
+      STR_FLOATER_NAVIGATOR: "Wreath Flyer Navigator"
+      STR_FLOATER_MEDIC: "Wreath Flyer Medic"
+      STR_FLOATER_ENGINEER: "Wreath Flyer Engineer"
+      STR_FLOATER_LEADER: "Wreath Flyer Leader"
+      STR_FLOATER_COMMANDER: "Wreath Flyer Commander"
+      STR_FLOATER_CORPSE: "Wreath Flyer Corpse"
+      STR_FLOATER_AUTOPSY: "Wreath Flyer autopsy"
+      STR_FLOATER_UFOPEDIA: "Wreath Flyers are dedicated decorators. The lower half of the body has been replaced by a anti-gravity unit which lets the creature float, and they use this power to hang ornaments high up (far too high up for anyone to ever reach them again)"
+      STR_FLOATER_AUTOPSY_UFOPEDIA: "The creature has been drastically altered by surgery. The wreath seems to somehow support their vital functions, taking over the function of heart, lungs and digestive system. Its pockets are filled with spare baubles."
+
+      STR_SNAKEMAN: "Giftman"
+      STR_SNAKEMAN_SOLDIER: "Giftman Soldier"
+      STR_SNAKEMAN_NAVIGATOR: "Giftman Navigator"
+      STR_SNAKEMAN_ENGINEER: "Giftman Engineer"
+      STR_SNAKEMAN_LEADER: "Giftman Leader"
+      STR_SNAKEMAN_COMMANDER: "Giftman Commander"
+      STR_SNAKEMAN_CORPSE: "Giftman Corpse"
+      STR_SNAKEMAN_AUTOPSY: "Giftman autopsy"
+      STR_SNAKEMAN_UFOPEDIA: "Giftmen carry their Christmas gifts with them everywhere - probably to protect them from poachers. Somewhat ironically, Giftmen have been reported to be the only alien to steal each others' gifts. They are tough and can resist extreme temperature variations. Their snake-like giant 'foot' protects all the vital organs. They appear to be under the command of some other intelligence which directs their incursions on earth."
+      STR_SNAKEMAN_AUTOPSY_UFOPEDIA: "The skin is extremely tough and heat resistant. The cardio-vascular system uses the hydraulic principle to create motion. Each Giftman carries up to two tightly wrapped presents on its shoulders. Attempts at opening these gifts have been futile. Left to its own devices, we suspect that this species would strive to hoard every gift on earth."
+
+      STR_CHRYSSALID: "Chrysdeer"
+      STR_CHRYSSALID_TERRORIST: "Chrysdeer Terrorist"
+      STR_CHRYSSALID_CORPSE: "Chrysdeer Corpse"
+      STR_CHRYSSALID_AUTOPSY: "Chrysdeer autopsy"
+      STR_CHRYSSALID_UFOPEDIA: "The Chrysdeer is a horrible being that for some reason have been given antlers. The creature is very rabid, so we should avoid its bite. And its claws. Everything about it should actually be avoided, even the antlers. Luckily, it cannot fly. It is deadly in close combat and will charge (antlers first) any person unlucky enough to be spotted. Instead of killing its victim, it will give them an insaitiable lust for for candy, turning it into a walking 'Zombycane'. Additionally, a new Chrysdeer will burst from the victim shortly after unless the body is completely destroyed. Chrysdeer seem to be associated with the Giftman race."
+      STR_CHRYSSALID_AUTOPSY_UFOPEDIA: "Their hide is extremely tough, but seemingly vulnerable to explosives. The brain is well developed, but apparently remains almost entirely unused. This creature is, for many reasons, a very effective terror weapon and we should fear it greatly."
+      CHRYSSALID_WEAPON: "Chrysdeer Weapon"
+
+      STR_SILACOID: "Snowcoid"
+      STR_SILACOID_TERRORIST: "Snowcoid Terrorist"
+      STR_SILACOID_CORPSE: "Snowcoid Corpse"
+      STR_SILACOID_AUTOPSY: "Snowcoid autopsy"
+      STR_SILACOID_UFOPEDIA: "This seems to just be a pile of snow. However, the crew claims it to be a sentient pile of snow. It is cold, wet and wholy yucky. It has been reported to have the strength to crush most things but with no thought behind it. It works with the Elfton race though we do not know how or why."
+      STR_SILACOID_AUTOPSY_UFOPEDIA: "The core of the creature is a wet, albeit compact, lump of slush. Its whole body seems to be a digestive system. Oddly, it does not entirely melt, and almost paradoxically fire and incendiary ammunition have no effect at all."
+      SILACOID_WEAPON: "Snowcoid Weapon"
+
+      STR_CELATID: "Gløggid"
+      STR_CELATID_TERRORIST: "Gløggid Terrorist"
+      STR_CELATID_CORPSE: "Gløggid Corpse"
+      STR_CELATID_AUTOPSY: "Gløggid autopsy"
+      STR_CELATID_UFOPEDIA: "This life-form can float at will and is filled with deadly-hot Gløgg. It is hostile to humans, and will fire scalding Gløgg at our soldiers if they are within range. It accompanies the Elfton race."
+      STR_CELATID_AUTOPSY_UFOPEDIA: "The current theory is that the Gløggid was made to easily transport gløgg even when in battle. Perhaps something went wrong with temperature adjustments and the aliens decided to just use it as a weapon. Whatever the case, it is very dangerous, and incredibly disgusting. We cannot determine how exactly it flies, but perhaps it is the exact ratio of raisins and almonds used along a alien wine. It also have organs to produce the wine internally."
+      CELATID_WEAPON: "Gløggid Weapon"
+
+      STR_SECTOPOD: "Nutcrackopod"
+      STR_SECTOPOD_TERRORIST: "Nutcrackopod Terrorist"
+      STR_SECTOPOD_CORPSE: "Nutcrackopod Corpse"
+      STR_SECTOPOD_AUTOPSY: "Nutcrackopod autopsy"
+      STR_SECTOPOD_UFOPEDIA: "Nutcrackopods have no real Christmas function. They are simply deadly weapons of destruction. Perhaps the aliens did not have time to theme it to Christmas. which seems likely given its many moving parts and pretty complex design."
+      STR_SECTOPOD_AUTOPSY_UFOPEDIA: "A sturdy, deadly weapon. Inside each sits a single Santoid. This robot is constructed with powerful armour capable of resisting most forms of attack, in particular plasma weapons. However, the sensing circuitry seems particularly vulnerable to laser weapons. They are sometimes fitted with Gløgg-based weaponry."
+      SECTOPOD_WEAPON: "Nutcrackopod Weapon"
+
+      STR_REAPER: "Snow Reaper"
+      STR_REAPER_TERRORIST: "Snow Reaper Terrorist"
+      STR_REAPER_CORPSE: "Snow Reaper Corpse"
+      STR_REAPER_AUTOPSY: "Snow Reaper autopsy"
+      STR_REAPER_UFOPEDIA: "This unnatural beast hides in (white) snow and jumps out at any passers-by. Half the time it eats you, the other half it eats you (but quickly). Snow Reapers are commonly seen with Wreath Flyers."
+      STR_REAPER_AUTOPSY_UFOPEDIA: "The Snow Reaper has double of most organs, most interestingly two 'brains' and two 'hearts'. Its thick white fur hides makes for good camoflauge in the snow, but is highly flammable. Don't look directly at it; you might antagonate it, and it's white fur is very reflective."
+      REAPER_WEAPON: "Snow Reaper Weapon"
+
+      STR_ZOMBIE: "Zombycane"
+      ZOMBIE_WEAPON: "Zombycane Weapon"
+
+      # UFOs
+      STR_SMALL_SCOUT: "Small Snowball"
+      STR_MEDIUM_SCOUT: "Medium Sleigh"
+      STR_LARGE_SCOUT: "Huge Hailstorm"
+      STR_HARVESTER: "Cookie Harvester"
+      STR_ABDUCTOR: "Naughty List Collector (Abductor)"
+      STR_TERROR_SHIP: "Christmas Lunch Ship (Terror)"
+      STR_BATTLESHIP: "Battle Bouble"
+      STR_SUPPLY_SHIP: "Present Freighter (Supply Ship)"
+
+      # Alien missions
+      STR_ALIEN_RESEARCH: "Alien (re)Search for Santa"
+      STR_ALIEN_HARVEST: "Yule Harvest"
+      STR_ALIEN_ABDUCTION: "Naughty List Abduction"
+      STR_ALIEN_INFILTRATION: "Chimney Infiltration"
+      STR_ALIEN_BASE: "Workshop Construction (Base)"
+      STR_ALIEN_TERROR: "Alien Christmas Lunch (Terror)"
+      STR_ALIEN_RETALIATION: "Alien Payback (But it's Christmassy)"
+      STR_ALIEN_SUPPLY: "Present Delivery (Supply)"
+
+      STR_TERROR_SITE: "ALIEN CHRISTMAS LUNCH (TERROR SITE)-{0}"
+      STR_ALIEN_BASE_: "WORKSHOP (BASE)-{0}"
+
+      # Weapons and equipment
+      STR_PLASMA_PISTOL: "Gløgg Pistol"
+      STR_PLASMA_PISTOL_UFOPEDIA: "Somehow, combining water jet technology with Gløgg has revealed incredible results. The Gløgg Pistol fires ultra-high-pressure scalding spiced wine."
+      STR_PLASMA_RIFLE: "Gløgg Gun"
+      STR_PLASMA_RIFLE_UFOPEDIA: "This powerful weapon fires scalding spiced wine at incredible speed."
+      STR_HEAVY_PLASMA: "Heavy Gløgg Cannon"
+      STR_HEAVY_PLASMA_UFOPEDIA: "The heaviest application yet of Gløgg yet. The added raisins make impact more deadly."
+      STR_PLASMA_PISTOL_CLIP: "Gløgg Refill (Pistol)"
+      STR_PLASMA_PISTOL_CLIP_UFOPEDIA: "Refill for the small alien Gløgg Pistol."
+      STR_PLASMA_RIFLE_CLIP: "Gløgg Refill (Rifle)"
+      STR_PLASMA_RIFLE_CLIP_UFOPEDIA: "This small bottle is used as a refill for the Gløgg Gun"
+      STR_HEAVY_PLASMA_CLIP: "Gløgg Refill (Heavy)"
+      STR_HEAVY_PLASMA_CLIP_UFOPEDIA: "This compact keg is used as a refill for the Heavy Gløgg Cannon"
+      STR_HOVERTANK_PLASMA: "Hovertank/Gløgg"
+      STR_HOVERTANK_PLASMA_UFOPEDIA: "Alien technology has added maneuverability and the power of pressurised Gløgg."
+      STR_PLASMA_CANNON: "Gløgg Cannon"
+      STR_SMALL_LAUNCHER: "Snowball Launcher"
+      STR_SMALL_LAUNCHER_UFOPEDIA: "A small launcher that fires 'Sleepy Snowballs'. Very useful for capturing live aliens."
+      STR_STUN_BOMB: "Sleepy Snowball"
+      STR_STUN_BOMB_UFOPEDIA: "The 'Sleepy Snowball' is used for capturing live human (or alien) specimens. One hit is usually enough for anyone to have to take a nap. It is fired from a Snowball Launcher."
+      STR_ALIEN_GRENADE: "Alien \"Present\""
+      STR_ALIEN_GRENADE_UFOPEDIA: "This device works in the same way as a Earth grenade - except it is wrapped in festive paper and far more dangerous."
+      STR_MIND_PROBE: "Naughty-or-Nice Scanner"
+      STR_MIND_PROBE_UFOPEDIA: "The Naughty-or-Nice Scanner reads brain waves. It can tell you much more than simply if someone has been naughty or nice. X-Com units can use it in combat to display an alien's characteristics. Click on the scanner and the 'use' option. Then click on an alien with the cursor."
+      STR_ELERIUM_115: "Concentrated Christmas Spirit"
+      STR_ELERIUM_115_UFOPEDIA: "This substance has unusual properties and functions as the aliens main source of power. It can create gravity waves, with 'hygge' as a byproduct. It is not naturally found in our solar system and cannot be reproduced."
