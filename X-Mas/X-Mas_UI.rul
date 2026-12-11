@@ -1,0 +1,532 @@
+# Christmas interface colours: red window frames, green buttons, gold text.
+# Delete this file to get the vanilla colours back.
+interfaces:
+  - type: mainMenu
+    elements:
+      - id: window
+        color: 127
+      - id: button
+        color: 239
+  - type: newBattleMenu
+    elements:
+      - id: window
+        color: 127
+      - id: button2
+        color: 239
+  - type: newGameMenu
+    elements:
+      - id: window
+        color: 127
+      - id: button
+        color: 239
+  - type: endGameStatistics
+    elements:
+      - id: window
+        color: 127
+      - id: list
+        color2: 138
+        border: 127
+      - id: button
+        color: 239
+  - type: geoCraft
+    elements:
+      - id: text2
+        color: 138
+      - id: text3
+        color2: 138
+      - id: button
+        color: 239
+      - id: list
+        border: 127
+  - type: intercept
+    elements:
+      - id: text2
+        color: 138
+      - id: button
+        color: 239
+      - id: list
+        border: 127
+  - type: craftPatrol
+    elements:
+      - id: button
+        color: 239
+  - type: craftError
+    elements:
+      - id: button
+        color: 239
+  - type: targetInfo
+    elements:
+      - id: button
+        color: 239
+  - type: confirmDestination
+    elements:
+      - id: button
+        color: 239
+  - type: confirmCydonia
+    elements:
+      - id: window
+        color: 127
+      - id: button
+        color: 239
+  - type: confirmLanding
+    elements:
+      - id: window
+        color: 127
+      - id: text
+        color: 138
+      - id: button
+        color: 239
+  - type: lowFuel
+    elements:
+      - id: button
+        color: 239
+  - type: UFOInfo
+    elements:
+      - id: window
+        color: 127
+      - id: text
+        color: 138
+      - id: button
+        color: 239
+  - type: UFOLost
+    elements:
+      - id: window
+        color: 127
+      - id: text
+        color: 138
+      - id: button
+        color: 239
+  - type: multipleTargets
+    elements:
+      - id: window
+        color: 127
+      - id: text
+        color: 138
+      - id: button
+        color: 239
+  - type: baseDestroyed
+    elements:
+      - id: window
+        color: 127
+      - id: text
+        color: 138
+      - id: button
+        color: 239
+  - type: baseDefense
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: button
+        color: 52
+  - type: terrorSite
+    elements:
+      - id: window
+        color: 127
+      - id: text
+        color: 138
+      - id: button
+        color: 239
+  - type: alienBase
+    elements:
+      - id: text
+        color: 138
+  - type: itemsArriving
+    elements:
+      - id: window
+        color: 127
+      - id: text1
+        color: 138
+      - id: button
+        color: 239
+  - type: geoResearch
+    elements:
+      - id: button
+        color: 239
+  - type: geoResearchComplete
+    elements:
+      - id: button
+        color: 239
+  - type: geoResearchRequired
+    elements:
+      - id: button
+        color: 239
+  - type: geoManufacture
+    elements:
+      - id: button
+        color: 239
+  - type: geoManufactureComplete
+    elements:
+      - id: button
+        color: 239
+  - type: dogfight
+    elements:
+      - id: standoffButton
+        color: 239
+      - id: cautiousButton
+        color: 239
+      - id: standardButton
+        color: 239
+      - id: aggressiveButton
+        color: 239
+      - id: disengageButton
+        color: 239
+      - id: ufoButton
+        color: 239
+  - type: baseNaming
+    elements:
+      - id: window
+        color: 127
+      - id: text
+        color: 138
+      - id: button
+        color: 239
+  - type: psiTraining
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: button1
+        color: 52
+      - id: button2
+        color: 52
+  - type: allocatePsi
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color: 52
+        border: 34
+      - id: button
+        color: 52
+  - type: fundingWindow
+    elements:
+      - id: text2
+        color: 138
+  - type: noContainment
+    elements:
+      - id: text
+        color: 138
+      - id: button
+        color: 239
+  - type: promotions
+    elements:
+      - id: heading
+        color: 138
+  - type: cannotReequip
+    elements:
+      - id: heading
+        color: 138
+      - id: button
+        color: 239
+  - type: debriefing
+    elements:
+      - id: heading
+        color: 138
+      - id: text
+        color: 138
+      - id: errorMessage
+        color: 138
+  - type: commendations
+    elements:
+      - id: heading
+        color: 138
+  - type: commendationsLate
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color: 52
+        color2: 144
+        border: 34
+      - id: button
+        color: 52
+  - type: sellMenu
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color: 144
+      - id: ammoColor
+        color: 52
+      - id: button
+        color: 52
+  - type: buyMenu
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color: 144
+      - id: ammoColor
+        color: 52
+      - id: button
+        color: 52
+  - type: manageContainment
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color2: 144
+        border: 34
+      - id: button
+        color: 52
+  - type: transferMenu
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color: 144
+      - id: ammoColor
+        color: 52
+      - id: button
+        color: 52
+  - type: transferConfirm
+    elements:
+      - id: button
+        color: 52
+      - id: text
+        color: 144
+  - type: transferInfo
+    elements:
+      - id: window
+        color: 34
+      - id: button
+        color: 52
+      - id: text
+        color: 52
+      - id: list
+        color: 144
+        border: 34
+  - type: placeFacility
+    elements:
+      - id: window
+        color: 34
+      - id: button
+        color: 52
+      - id: text
+        color: 144
+  - type: dismantleFacility
+    elements:
+      - id: button
+        color: 52
+      - id: text
+        color: 144
+  - type: manufactureMenu
+    elements:
+      - id: window
+        color: 34
+      - id: text1
+        color: 52
+      - id: list
+        color: 144
+        border: 34
+      - id: button
+        color: 52
+  - type: selectNewManufacture
+    elements:
+      - id: button
+        color: 52
+  - type: allocateManufacture
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color: 144
+      - id: button
+        color: 52
+  - type: manufactureInfo
+    elements:
+      - id: list
+        color: 144
+      - id: button2
+        color: 52
+  - type: researchMenu
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color: 52
+        border: 34
+      - id: button
+        color: 52
+  - type: selectNewResearch
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        border: 34
+      - id: button
+        color: 52
+  - type: allocateResearch
+    elements:
+      - id: button2
+        color: 52
+  - type: baseInfo
+    elements:
+      - id: button
+        color: 52
+  - type: storesInfo
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color: 144
+      - id: button
+        color: 52
+  - type: costsInfo
+    elements:
+      - id: text1
+        color2: 144
+      - id: list
+        color: 144
+  - type: soldierList
+    elements:
+      - id: text1
+        color: 144
+      - id: list
+        color: 144
+        color2: 52
+      - id: button
+        color: 52
+  - type: soldierInfo
+    elements:
+      - id: text1
+        color: 144
+      - id: button
+        color: 52
+  - type: sackSoldier
+    elements:
+      - id: text
+        color: 144
+      - id: button
+        color: 52
+  - type: soldierArmor
+    elements:
+      - id: window
+        color: 34
+  - type: soldierMemorial
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: list
+        color: 52
+        color2: 144
+        border: 34
+      - id: button
+        color: 52
+  - type: soldierDiary
+    elements:
+      - id: text1
+        color: 144
+      - id: text2
+        color2: 144
+      - id: list
+        color: 144
+      - id: button
+        color: 52
+  - type: soldierDiaryPerformance
+    elements:
+      - id: text1
+        color: 144
+      - id: text2
+        color2: 144
+      - id: list
+        color: 144
+      - id: button
+        color: 52
+  - type: soldierDiaryMission
+    elements:
+      - id: window
+        color: 34
+  - type: craftEquipment
+    elements:
+      - id: list
+        color: 144
+      - id: ammoColor
+        color: 52
+  - type: craftArmor
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 144
+      - id: button
+        color: 52
+      - id: list
+        color: 144
+  - type: craftInfo
+    elements:
+      - id: window
+        color: 34
+      - id: text1
+        color: 144
+      - id: text3
+        color: 144
+      - id: button
+        color: 52
+  - type: craftWeapons
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 52
+      - id: list
+        color: 144
+      - id: button
+        color: 52
+  - type: craftSoldiers
+    elements:
+      - id: window
+        color: 34
+      - id: text
+        color: 52
+      - id: list
+        color: 144
+        border: 34
+      - id: button
+        color: 52
+  - type: craftSelect
+    elements:
+      - id: list
+        color: 144
+      - id: button
+        color: 52
+  - type: basescape
+    elements:
+      - id: text2
+        color: 52
+      - id: text3
+        color: 144
+      - id: textTooltip
+        color: 144
+  - type: briefing
+    elements:
+      - id: button
+        color: 239
+        color2: 239
+      - id: text
+        color: 138
