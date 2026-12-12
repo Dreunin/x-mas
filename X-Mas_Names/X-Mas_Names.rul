@@ -1,0 +1,6 @@
+# remove the 'delete' line to simply mix Christmas names with normal ones.
+soldiers:
+  - type: STR_SOLDIER
+    soldierNames:
+      - delete
+      - SoldierNamesXmas/Christmas.nam

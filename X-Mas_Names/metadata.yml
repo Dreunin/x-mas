@@ -1,0 +1,9 @@
+#
+# metadata.yml for X-Com: Save X-Max - Christmas Soldier Names
+
+name: "X-Max - Soldier Names"
+version: "0.5"
+description: "Christmassy names"
+author: dreunin
+
+master: xcom1

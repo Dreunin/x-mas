@@ -382,11 +382,6 @@ items:
     bulletSprite: 11
   - type: STR_ALIEN_GRENADE
     handSprite: 128
-# Adds the Christmas name pool on top of the normal nationalities. Remove the following 4 lines to disable those name
-soldiers:
-  - type: STR_SOLDIER
-    soldierNames:
-      - SoldierNamesXmas/Christmas.nam
 extraStrings:
   - type: en-US
     strings:

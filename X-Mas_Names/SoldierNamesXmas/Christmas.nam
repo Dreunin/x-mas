@@ -1,4 +1,6 @@
-# Christmas name pool: characters from Danish TV Christmas shows (called "julekalendere"), plus a few festive extras
+# Christmas name pool
+# some Danish TV Christmas shows ("julekalendere")
+# some general festive extras and international Christmas names
 globalWeight: 3300
 lookWeights:
   - 49
@@ -28,6 +30,9 @@ maleFirst:
   - Rudolf
   - Nissen
   - Klejne
+  # More Christmas names
+  - Nicholas
+  - Ebenezer
 femaleFirst:
   # Pyrus
   - Kandis
@@ -49,6 +54,12 @@ femaleFirst:
   # Festive extras
   - Lucia
   - Gløgg
+  # More Christmas names
+  - Holly
+  - Ivy
+  - Noelle
+  - Carol
+  - Joy
 maleLast:
   - Bertramsen
   - Guttenborg
@@ -67,3 +78,9 @@ maleLast:
   - Kravlenisse
   - Nissemand
   - Risengrød
+  # More Christmas names
+  - Kringle
+  - Frost
+  - Winters
+  - Snow
+  - Scrooge
