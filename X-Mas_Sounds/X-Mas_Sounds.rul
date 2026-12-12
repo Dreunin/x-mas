@@ -1,0 +1,53 @@
+# New death sounds. Remove to get vanilla screams back
+extraSounds:
+  - type: BATTLE.CAT
+    files:
+      500: Sounds/Santareal.wav
+      501: Sounds/Elfton.wav
+      502: Sounds/Wreath.wav
+      503: Sounds/Reaper.wav
+      504: Sounds/Santoid.wav
+units:
+  # Santareal
+  - type: STR_ETHEREAL_SOLDIER
+    deathSound: 500
+  - type: STR_ETHEREAL_LEADER
+    deathSound: 500
+  - type: STR_ETHEREAL_COMMANDER
+    deathSound: 500
+  # Elfton
+  - type: STR_MUTON_SOLDIER
+    deathSound: 501
+  - type: STR_MUTON_NAVIGATOR
+    deathSound: 501
+  - type: STR_MUTON_ENGINEER
+    deathSound: 501
+  # Wreath
+  - type: STR_FLOATER_SOLDIER
+    deathSound: 502
+  - type: STR_FLOATER_NAVIGATOR
+    deathSound: 502
+  - type: STR_FLOATER_MEDIC
+    deathSound: 502
+  - type: STR_FLOATER_ENGINEER
+    deathSound: 502
+  - type: STR_FLOATER_LEADER
+    deathSound: 502
+  - type: STR_FLOATER_COMMANDER
+    deathSound: 502
+  # Reaper
+  - type: STR_REAPER_TERRORIST
+    deathSound: 503
+  # Santoid
+  - type: STR_SECTOID_SOLDIER
+    deathSound: 504
+  - type: STR_SECTOID_NAVIGATOR
+    deathSound: 504
+  - type: STR_SECTOID_MEDIC
+    deathSound: 504
+  - type: STR_SECTOID_ENGINEER
+    deathSound: 504
+  - type: STR_SECTOID_LEADER
+    deathSound: 504
+  - type: STR_SECTOID_COMMANDER
+    deathSound: 504

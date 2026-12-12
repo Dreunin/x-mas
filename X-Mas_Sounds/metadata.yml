@@ -1,0 +1,9 @@
+#
+# metadata.yml for X-Com: Save X-Max - Christmas Death Sounds
+
+name: "X-Com: Save X-Max - Christmas Death Sounds"
+version: "0.5"
+description: "Optional add-on for X-Com: Save X-Max. Gives some enemies their own death sounds."
+author: dreunin
+
+master: xcom1
