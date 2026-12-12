@@ -531,7 +531,7 @@ interfaces:
       - id: text
         color: 138
 
-# UI backgrounds 
+# Christmas UI backgrounds
 extraSprites:
   - type: BACK01.SCR
     singleImage: true
@@ -542,3 +542,29 @@ extraSprites:
     singleImage: true
     files:
       0: Sprites/UI/BACK03.png
+# equipment / base defense
+  - type: BACK04.SCR
+    singleImage: true
+    files:
+      0: Sprites/UI/BACK04.png
+  # research
+  - type: BACK05.SCR
+    singleImage: true
+    files:
+      0: Sprites/UI/BACK05.png
+#  buy/sell/transfer, monthly report
+  - type: BACK13.SCR
+    singleImage: true
+    files:
+      0: Sprites/UI/BACK13.png
+#  # Geoscape side panel 
+  - type: GEOBORD.SCR
+    singleImage: true
+    files:
+      0: Sprites/UI/GEOBORD.png
+#  # Battlescape menus 
+  - type: TAC00.SCR
+    singleImage: true
+    files:
+      0: Sprites/UI/TAC00.png
+
