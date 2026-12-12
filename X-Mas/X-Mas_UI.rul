@@ -530,3 +530,15 @@ interfaces:
         color2: 239
       - id: text
         color: 138
+
+# UI backgrounds 
+extraSprites:
+  - type: BACK01.SCR
+    singleImage: true
+    files:
+      0: Sprites/UI/BACK01.png
+# terror site / alien base detected
+  - type: BACK03.SCR
+    singleImage: true
+    files:
+      0: Sprites/UI/BACK03.png
