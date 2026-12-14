@@ -13,18 +13,19 @@ What's changed
 
 **Aliens**
 
-* Sectoids -> Santoids (credit to kav2k)
-* Ethereals -> Santareals (credit to kav2k)
-* Cyberdiscs -> Cybergifts (credit to kav2k)
-* Sectopods -> Nutcrackopods
-* Mutons -> Elftons
-* Floaters -> Wreath Flyers 
-* Reapers -> Snow Reapers 
-* Chryssalids -> Chrysdeer 
-* Zombies -> Zombycanes 
-* Silacoids -> Snowcoids
-* Snakemen -> Giftmen 
-* Celatids -> Gløggids
+| Original | | Christmas | |
+|:-:|:-:|:-:|:--|
+| ![Sectoid](gifs/original_sectoid.png) | -> | ![Santoids](gifs/santoid.gif) | Sectoids -> Santoids (credit to kav2k) |
+| ![Ethereal](gifs/original_ethereal.png) | -> | ![Santareals](gifs/santareal.gif) | Ethereals -> Santareals (credit to kav2k) |
+| ![Cyberdisc](gifs/original_cyberdisc.png) | -> | ![Cybergifts](gifs/cybergift.gif) | Cyberdiscs -> Cybergifts (credit to kav2k) |
+| ![Muton](gifs/original_muton.png) | -> | ![Elftons](gifs/elfton.gif) | Mutons -> Elftons |
+| ![Floater](gifs/original_floater.png) | -> | ![Wreath Flyers](gifs/wreath_flyer.gif) | Floaters -> Wreath Flyers |
+| ![Reaper](gifs/original_reaper.png) | -> | ![Snow Reapers](gifs/snow_reaper.gif) | Reapers -> Snow Reapers |
+| ![Chryssalid](gifs/original_chryssalid.png) | -> | ![Chrysdeer](gifs/chrysdeer.gif) | Chryssalids -> Chrysdeer |
+| ![Zombie](gifs/original_zombie.png) | -> | ![Zombycanes](gifs/zombycane.gif) | Zombies -> Zombycanes |
+| ![Snakemen](gifs/original_snakeman.png) | -> | ![Giftmen](gifs/giftman.gif) | Snakemen -> Giftmen |
+| ![Celatid](gifs/original_celatid.png) | -> | ![Gløggids](gifs/gloeggid.gif) | Celatids -> Gløggids |
+
 
 **Everything else**
 
