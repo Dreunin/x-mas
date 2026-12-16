@@ -1,9 +1,9 @@
 #
-# metadata.yml for X-Com: Save X-Max - Christmas Death Sounds
+# metadata.yml for X-Com: Save X-Max - Christmas Sounds
 
-name: "X-Com: Save X-Max - Christmas Death Sounds"
+name: "X-Com: Save X-Max - Christmas Sounds"
 version: "0.5"
-description: "Optional add-on for X-Com: Save X-Max. Gives some enemies their own death sounds."
+description: "Optional add-on for X-Com: Save X-Max. Gives some enemies their own death sounds, gives the Cybergift sleigh bells and the Chrysdeer moose calls."
 author: dreunin
 
 master: xcom1

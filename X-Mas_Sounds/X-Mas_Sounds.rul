@@ -1,4 +1,4 @@
-# New death sounds. Remove to get vanilla screams back
+# New death/Christmas sound effects
 extraSounds:
   - type: BATTLE.CAT
     files:
@@ -7,6 +7,9 @@ extraSounds:
       502: Sounds/Wreath.wav
       503: Sounds/Reaper.wav
       504: Sounds/Santoid.wav
+      505: Sounds/Cybergift_move.wav
+      506: Sounds/Chrysdeer_death.wav
+      507: Sounds/Chrysdeer_attack.wav
 units:
   # Santareal
   - type: STR_ETHEREAL_SOLDIER
@@ -51,3 +54,10 @@ units:
     deathSound: 504
   - type: STR_SECTOID_COMMANDER
     deathSound: 504
+  - type: STR_CYBERDISC_TERRORIST
+    moveSound: 505
+  - type: STR_CHRYSSALID_TERRORIST
+    deathSound: 506
+items:
+  - type: CHRYSSALID_WEAPON
+    meleeSound: 507

@@ -36,12 +36,24 @@ What's changed
 
 The mod only changes images, names and texts, so it should work alongside other mods.
 
+**Christmas Sounds (optional add-on, off by default)**
+
+Replaced sounds:
+
+* Death sounds of Santoids, Santareals, Elftons, Wreath Flyers, Snow Reapers and Chrysdeer
+* Cybergift hovering: hover hum -> sleigh bells
+* Chrysdeer attacking: moose call
+
+
 Credits
 ---
 
 Based on [X-Mas: Christmas Revenge](https://openxcom.mod.io/x-mas-christmas-revenge) by kav2k. This is a continuation of their mod and original idea. The Santoids, Santareals and Cybergift art was done by them.
 
 The "Snowcoid" body and death sprite were generated.
+
+The sleigh bells and Chrysdeer sounds are public domain (CC0) sounds from Freesound.org: [Sleigh bells hit](https://freesound.org/people/Selector/sounds/369506/) by Selector and [Moose_Elk](https://freesound.org/people/gleith/sounds/486554/) by gleith.
+
 
 
 _This mod is licensed under CC-BY-4.0, so feel free to reuse with attribution._
